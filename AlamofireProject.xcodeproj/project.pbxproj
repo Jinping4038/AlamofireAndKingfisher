@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EA6BAB5C2E8B5E9D0006AD51 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = EA6BAB5B2E8B5E9D0006AD51 /* Kingfisher */; };
+		EA9D1DFC2E8B3B4500FCE4EF /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = EA9D1DFB2E8B3B4500FCE4EF /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		EA9D1DD92E8B375900FCE4EF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA6BAB5C2E8B5E9D0006AD51 /* Kingfisher in Frameworks */,
+				EA9D1DFC2E8B3B4500FCE4EF /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = AlamofireProject;
 			packageProductDependencies = (
+				EA9D1DFB2E8B3B4500FCE4EF /* Alamofire */,
+				EA6BAB5B2E8B5E9D0006AD51 /* Kingfisher */,
 			);
 			productName = AlamofireProject;
 			productReference = EA9D1DCB2E8B375600FCE4EF /* AlamofireProject.app */;
@@ -195,6 +204,10 @@
 			);
 			mainGroup = EA9D1DC22E8B375600FCE4EF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EA9D1DFA2E8B3B4500FCE4EF /* XCRemoteSwiftPackageReference "Alamofire" */,
+				EA6BAB5A2E8B5E9D0006AD51 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EA9D1DCC2E8B375600FCE4EF /* Products */;
 			projectDirPath = "";
@@ -550,6 +563,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EA6BAB5A2E8B5E9D0006AD51 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+		EA9D1DFA2E8B3B4500FCE4EF /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EA6BAB5B2E8B5E9D0006AD51 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA6BAB5A2E8B5E9D0006AD51 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		EA9D1DFB2E8B3B4500FCE4EF /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA9D1DFA2E8B3B4500FCE4EF /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EA9D1DC32E8B375600FCE4EF /* Project object */;
 }
